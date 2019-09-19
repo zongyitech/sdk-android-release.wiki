@@ -10,7 +10,7 @@
             android:name="com.yiru.jxdl.at.wxapi.WXEntryActivity"  
             android:exported="true"  
             android:label="@string/app_name"  
-            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />  
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />    
          ### 微信支付
         <activity
             android:name="com.yiru.jxdl.at.wxapi.WXPayEntryActivity"
