@@ -1,7 +1,7 @@
 # Android 集成流程 
-1.Android Studio环境下：/
-在build.gradle文件中，添加如下依赖即可：/
-`dependencies {/
+1.Android Studio环境下：  
+在build.gradle文件中，添加如下依赖即可：  
+`dependencies {
     compile 'com.tencent.mm.opensdk:wechat-sdk-android-without-mta:+'/
 }`/
 2.在AndroidManifest.xml中添加/
