@@ -5,13 +5,13 @@
     compile 'com.tencent.mm.opensdk:wechat-sdk-android-without-mta:+'  
 }`  
 ## 2.在AndroidManifest.xml中添加  
-`       <!-- 微信登录 -->  
+`       ### 微信登录 
         <activity  
             android:name="com.yiru.jxdl.at.wxapi.WXEntryActivity"  
             android:exported="true"  
             android:label="@string/app_name"  
             android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />  
-         <!-- 微信支付 -->
+         ### 微信支付
         <activity
             android:name="com.yiru.jxdl.at.wxapi.WXPayEntryActivity"
             android:exported="true"
